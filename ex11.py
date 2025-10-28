@@ -1,3 +1,5 @@
+import time
+
 pb = 0
 ds = 0
 
@@ -11,4 +13,5 @@ while ds < 5:
         ds += 1
 
 print(f"Total de peças boas no lote: {pb}")
+time.sleep(1)
 print("5 peças defeituosas encontradas seguidas. Encerrando programa.")
